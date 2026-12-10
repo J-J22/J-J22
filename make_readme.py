@@ -21,7 +21,9 @@ def h(label):
     return pic(f"assets/h-{label.replace(' ', '-')}", label, "100%")
 
 
-cards = [("reiatsuflow", "https://github.com/J-J22/reiatsuflow", "ReiatsuFlow, study planner for linux"),
+cards = [("briefready", "https://github.com/J-J22/briefready", "BriefReady, from a messy client brief to an accepted deal"),
+         ("kalakalam", "https://kalakalam.aivcj.com", "Kala-Kalam, fair contracts for india's creators"),
+         ("reiatsuflow", "https://github.com/J-J22/reiatsuflow", "ReiatsuFlow, study planner for linux"),
          ("smriti", "https://github.com/J-J22/smriti", "Smriti, offline app for dementia care"),
          ("vision", "https://github.com/J-J22/Vision", "Vision, ai agents from idea to deployment"),
          ("portfolio", "https://j-j22.github.io", "Portfolio, my pixel site")]
